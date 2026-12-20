@@ -1,0 +1,9 @@
+label enoding/ one hot coding
+
+brand --> bmw, tesla, toyota
+fuel type --> cng, petrol, desiel
+
+doesn't understand it so it convert it into 
+bmw-1 or [1,0,0]
+tesla-2 or [0,1,0]
+toyota-3 or [0,0,1]
