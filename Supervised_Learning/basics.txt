@@ -1,0 +1,9 @@
+Supervised learning is a type of Machine Learning in which a model is trained using labelled data.
+Labelled data means we already know the correct output for each input.
+Example: Student result prediction
+StudyHours	Result
+2	        Fail
+4	        Pass
+6	        Pass
+8	        Pass
+The model learns the relationship between study hours and results. When we provide new study hours, it predicts the result.
